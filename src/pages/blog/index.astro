@@ -11,6 +11,12 @@ const formatDate = (date: Date) => date.toLocaleDateString('en', { dateStyle: 'l
     <p class="font-mono text-sm uppercase tracking-widest text-accent">From the dora team</p>
     <h1 class="mt-4 text-5xl font-medium text-text-bright">Blog</h1>
     <p class="mt-6 text-xl text-neutral-2">News, releases, and engineering stories.</p>
+    <p class="mt-4 leading-relaxed text-text-dim">
+      For application case studies, robot demos, and weekly updates from the wider dora community, see the
+      <a href="https://dora-rs.org/en/blog/" target="_blank" rel="noopener noreferrer" class="text-accent underline underline-offset-4">ecosystem blog</a>
+      and <a href="https://dora-rs.org/en/weekly/" target="_blank" rel="noopener noreferrer" class="text-accent underline underline-offset-4">This Week in Dora</a>
+      on dora-rs.org.
+    </p>
     <div class="mt-14 divide-y divide-surface-3 border-y border-surface-3">
       {posts.length === 0 && <p class="py-10 text-neutral-2">No posts yet. Check back soon.</p>}
       {posts.map((post) => (

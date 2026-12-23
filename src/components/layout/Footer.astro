@@ -2,27 +2,31 @@
 const base = '';
 const isZhCn = Astro.url.pathname.includes('/zh-cn');
 
+// Prefix with the home path so the section links also work from sub-pages.
+const home = isZhCn ? `${base}/zh-cn/` : `${base}/`;
 const links = isZhCn ? [
-  { text: '特性', href: '#features' },
-  { text: '架构', href: '#architecture' },
-  { text: '性能', href: '#performance' },
-  { text: '快速开始', href: '#quickstart' },
+  { text: '特性', href: `${home}#features` },
+  { text: '架构', href: `${home}#architecture` },
+  { text: '性能', href: `${home}#performance` },
+  { text: '快速开始', href: `${home}#quickstart` },
 ] : [
-  { text: 'Features', href: '#features' },
-  { text: 'Architecture', href: '#architecture' },
-  { text: 'Performance', href: '#performance' },
-  { text: 'Quick Start', href: '#quickstart' },
+  { text: 'Features', href: `${home}#features` },
+  { text: 'Architecture', href: `${home}#architecture` },
+  { text: 'Performance', href: `${home}#performance` },
+  { text: 'Quick Start', href: `${home}#quickstart` },
 ];
 
 const external = isZhCn ? [
   { text: '博客', href: `${base}/blog/` },
   { text: '手册', href: `${base}/zh-cn/book` },
+  { text: '生态与社区', href: 'https://dora-rs.org/' },
   { text: 'GitHub', href: 'https://github.com/dora-rs/dora' },
   { text: 'Discord', href: 'https://discord.gg/6eMGGutkfE' },
   { text: 'API 文档', href: 'https://docs.rs/dora-node-api' },
 ] : [
   { text: 'Blog', href: `${base}/blog/` },
   { text: 'Book', href: `${base}/book` },
+  { text: 'Ecosystem & Community', href: 'https://dora-rs.org/en/' },
   { text: 'GitHub', href: 'https://github.com/dora-rs/dora' },
   { text: 'Discord', href: 'https://discord.gg/6eMGGutkfE' },
   { text: 'API Docs', href: 'https://docs.rs/dora-node-api' },
